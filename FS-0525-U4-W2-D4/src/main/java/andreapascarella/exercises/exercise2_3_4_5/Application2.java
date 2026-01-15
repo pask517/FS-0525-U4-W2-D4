@@ -69,6 +69,6 @@ public class Application2 {
 //--------------------------------------------------------------------------ESERCIZIO 5---------------------------------------------------------------------
 
         Map<String, Double> productsPerCategory = products.stream().collect(Collectors.groupingBy(Product::getCategory, Collectors.summingDouble(Product::getPrice)));
-        productsPerCategory.forEach((category, total) -> System.out.println("La somma dei prodotti nella cateogoria " + category + " é: " + total));
+        productsPerCategory.forEach((category, total) -> System.out.println("La somma dei prodotti nella categoria " + category + " é: " + total));
     }
 }
